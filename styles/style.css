@@ -1,0 +1,208 @@
+@font-face {
+  font-family: inter;
+  src: url(../assets/fonts/InterVariable.woff2);
+}
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+input {
+  all: unset;
+}
+
+button {
+  all: unset;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  background-color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: inter, sans-serif;
+  color: white;
+}
+
+.form__container {
+  background-color: #111;
+  border-radius: 4px;
+  box-shadow: 0px 0px 4px 0px rgba(60, 60, 60, 0.9);
+  width: 400px;
+  padding: 48px;
+  margin: 0 auto;
+}
+
+.form__heading {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 2;
+}
+
+.form__header::first-letter {
+  text-transform: uppercase;
+}
+
+.form__description {
+  font-size: 14px;
+  color: #eee;
+  font-weight: 500;
+}
+
+.form__description::first-letter {
+  text-transform: uppercase;
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.g-1 {
+  gap: 1rem;
+}
+.g-2 {
+  gap: 2rem;
+}
+.g-3 {
+  gap: 3rem;
+}
+
+.mt-2 {
+  margin-top: 2rem;
+}
+
+.full-width {
+  width: 100%;
+}
+
+/* username input box */
+.form__body .username {
+  height: auto;
+  width: 100%;
+  position: relative;
+}
+
+.username__label {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 20px;
+  transition: 0.4s;
+  font-size: 1.6rem;
+  color: #fff;
+  pointer-events: none;
+}
+
+.username__label::first-letter {
+  text-transform: uppercase;
+}
+
+.username__input {
+  width: 100%;
+  height: 100%;
+  padding-block: 15px;
+  font-size: 20px;
+  border-bottom: 1px solid #555;
+  transition: 0.4s;
+}
+
+.username__input:focus {
+  border-bottom: 2px solid #00ffc3;
+}
+
+.username__input:valid {
+  border-bottom: 2px solid #00ffc3;
+}
+
+.username__input:focus ~ .username__label,
+.username__input:valid ~ .username__label {
+  top: 0;
+  transform: translateY(0);
+  left: 0;
+  font-size: 12px;
+  color: #00ffc3;
+}
+
+/* ------ password input box ------ */
+.form__body .password {
+  height: auto;
+  width: 100%;
+  position: relative;
+}
+
+.password__label {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 20px;
+  transition: 0.4s;
+  font-size: 1.6rem;
+  color: #fff;
+}
+
+.password__label::first-letter {
+  text-transform: uppercase;
+}
+
+.password__input {
+  width: 100%;
+  height: 100%;
+  padding: 20px 15px 10px 0px;
+  font-size: 20px;
+  border-bottom: 1px solid #555;
+  transition: 0.4s;
+}
+
+.password__input:focus {
+  border-bottom: 2px solid #00ffc3;
+}
+
+.password__input:valid {
+  border-bottom: 2px solid #00ffc3;
+}
+
+.password__input:focus ~ .password__label,
+.password__input:valid ~ .password__label {
+  top: 0;
+  transform: translateY(0);
+  left: 0;
+  font-size: 12px;
+  color: #00ffc3;
+}
+
+/* button */
+.btn {
+  border: 2px solid #00ffc3;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  padding-block: 14px;
+  text-align: center;
+  padding-inline: 7.5px;
+  transition: 0.4s;
+}
+
+.btn::first-letter {
+  text-transform: uppercase;
+}
+
+.btn:hover {
+  color: #111;
+  background-color: #00ffc3;
+}
+
+.btn--primary {
+  background-color: transparent;
+  color: #00ffc3;
+}

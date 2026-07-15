@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="charset" content="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <title>01-login form</title>
+  </head>
+  <body>
+    <section class="form__container">
+      <form action="#" method="post" class="login-form flex-col g-2">
+        <div class="form__header">
+          <h1 class="form__heading">back to your digital life</h1>
+          <p class="form__description">choose one of the option to go</p>
+        </div>
+        <div class="form__body flex-col g-2">
+          <div class="username">
+            <input class="username__input" type="text" name="userName" id="username" required autocomplete="off" />
+            <label class="username__label" for="username">name</label>
+          </div>
+          <div class="password">
+            <input class="password__input" type="password" name="password" id="password" required />
+            <label class="password__label" for="password">password</label>
+          </div>
+        </div>
+        <button class="btn btn--primary mt-2 full-width">send</button>
+      </form>
+    </section>
+  </body>
+</html>
