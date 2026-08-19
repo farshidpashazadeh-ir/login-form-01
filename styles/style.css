@@ -110,7 +110,7 @@ body {
 .username__input {
   width: 100%;
   height: 100%;
-  padding-block: 15px;
+  padding: 20px 15px 10px 0px;
   font-size: 20px;
   border-bottom: 1px solid #555;
   transition: 0.4s;
@@ -203,6 +203,5 @@ body {
 }
 
 .btn--primary {
-  background-color: transparent;
   color: #00ffc3;
 }
